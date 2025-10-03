@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**Nithishka-Codes/Nithishka-Codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+Hey there! I'm **Nithishka**, a student developer from **Mulugu, Telangana**.  
+I’m currently diving deep into **Python**, with **Java** lined up next.  
+I love breaking down logic into beginner-friendly steps and turning simple ideas into practical tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 What I’m About
+- Learning by doing—especially through pattern printing and syntax exploration
+- Building tools that help students understand code faster
+- Always curious, always improving—one line of code at a time
+
+> *“Code should feel like clarity, not chaos.”* — my personal motto
+
+### 🔧 Tech Stack
+- 🐍 Python (primary)
+- ☕ Java (learning)
+- 💻 VS Code, GitHub, basic CLI
+
+### 📍 Location
+Mulugu, Telangana, India 🇮🇳
+
